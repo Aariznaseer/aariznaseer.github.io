@@ -1,0 +1,26 @@
+# keep only what the live site uses
+assets/*
+!assets/arch1.jpg
+!assets/arch2.jpg
+!assets/citynight.jpg
+!assets/citynight2.jpg
+!assets/desk.jpg
+!assets/desk2.jpg
+!assets/keyboard.jpg
+!assets/lighttrail.jpg
+!assets/me.jpg
+!assets/me-body-hd.webp
+!assets/me-head-hd.webp
+!assets/me-toon-hd.webp
+!assets/meeting.jpg
+!assets/monolith.jpg
+!assets/news.jpg
+!assets/p-construction.jpg
+!assets/p-traffic.jpg
+!assets/p-travel.jpg
+!assets/servers.jpg
+!assets/stairs.jpg
+!assets/stairs2.jpg
+!assets/zoca-site.jpg
+!assets/zoca-way.jpg
+_*.html
