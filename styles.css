@@ -983,3 +983,11 @@ body.ready .h3-scene { opacity: 1; transform: none; }
 .sc-orb { mask: url(#moonMask); }
 :root[data-theme="light"] .sc-orb { mask: none; }
 @media (prefers-color-scheme: light) { :root:not([data-theme="dark"]) .sc-orb { mask: none; } }
+/* calmer, natural portrait motion (no tilt seams, no painted eyelids) */
+.hero3 .p-head { transform: translate(calc(var(--hx, 0) * 3px), calc(var(--hy, 0) * 2px)); transition: transform .3s linear; }
+.hero3 .p-sway { animation: none; }
+.hero3 .lid { display: none; }
+.hero3 .puppet { animation: bob 5.5s ease-in-out infinite; }
+.hero3 .p-body { animation: none; }
+@keyframes bob { 50% { transform: translateY(-4px) scale(1.004); } }
+@media (prefers-reduced-motion: reduce) { .hero3 .puppet { animation: none; } }
