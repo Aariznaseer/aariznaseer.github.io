@@ -21,10 +21,13 @@
   $("heroTag").textContent = P.tagline;
   // Animated cartoon puppet (head + body layers) or an optional video loop
   if ($("puppet")) {
-    if (P.heroVideo) {
-      const v = $("heroVideo"); v.src = P.heroVideo; v.preload = "auto"; $("puppet").classList.add("has-video");
+    const v = $("heroVideo");
+    const isSafari = /^((?!chrome|chromium|android|crios|edg).)*safari/i.test(navigator.userAgent);
+    if (P.heroVideo && !reduced && !isSafari && v.canPlayType('video/webm; codecs="vp9"')) {
+      v.src = P.heroVideo; v.preload = "auto"; v.muted = true; v.loop = true; v.playsInline = true;
+      v.addEventListener("playing", () => $("puppet").classList.add("has-video"), { once: true });
       v.play?.().catch(() => {});
-    } else { $("heroVideo").remove(); }
+    } else { v.remove(); }
     $("toonBody").src = P.cartoonBody || P.cartoon || P.photo || "";
     if (P.cartoonHead) $("toonHead").src = P.cartoonHead; else $("pHead").remove();
     const bubbles = P.bubbles || [];

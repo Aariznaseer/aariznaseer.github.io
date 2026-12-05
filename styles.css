@@ -991,3 +991,7 @@ body.ready .h3-scene { opacity: 1; transform: none; }
 .hero3 .p-body { animation: none; }
 @keyframes bob { 50% { transform: translateY(-4px) scale(1.004); } }
 @media (prefers-reduced-motion: reduce) { .hero3 .puppet { animation: none; } }
+
+/* HD video portrait (transparent WebM) */
+.hero3 .p-video { object-fit: contain; object-position: bottom; -webkit-mask-image: none; mask-image: none; }
+.hero3 .puppet.has-video { animation: none; }

@@ -25,7 +25,7 @@ const PROFILE = {
   cartoon: "assets/me-toon-hd.webp",
   cartoonHead: "assets/me-head-hd.webp",
   cartoonBody: "assets/me-body-hd.webp",
-  heroVideo: "", // optional: e.g. "assets/me-anim.mp4" (AI-animated loop) — replaces the live puppet when set
+  heroVideo: "assets/me-anim.webm", // optional: e.g. "assets/me-anim.mp4" (AI-animated loop) — replaces the live puppet when set
   bubbles: ["Shipping a new feature…", "I code.", "I ship.", "I fix.", "Agents: 50+ edits done ✓", "New template live 🚀"],
   heroImage: "assets/hero.jpg",
   contactImage: "assets/stairs.jpg",

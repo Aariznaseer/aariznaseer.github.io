@@ -23,4 +23,6 @@ assets/*
 !assets/stairs2.jpg
 !assets/zoca-site.jpg
 !assets/zoca-way.jpg
+!assets/me-anim.webm
 _*.html
+video-src/
